@@ -35,7 +35,6 @@ h1{margin:.2rem 0;font-size:clamp(2rem,8vw,3.2rem);font-weight:400;font-style:it
 .casilla:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
 
 footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;margin-top:2rem;font-style:italic;opacity:.8}
-.prueba{font-size:.85rem;font-style:normal}
 
 /* Tarjeta */
 #velo{position:fixed;inset:0;z-index:5;background:rgba(10,14,30,.8);display:flex;align-items:center;justify-content:center;padding:1rem;overflow:auto}
