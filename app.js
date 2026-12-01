@@ -121,6 +121,8 @@ $("#titulo").textContent = CONFIG.titulo;
 $("#para").textContent = CONFIG.para;
 $("#firma").textContent = CONFIG.firma;
 document.title = CONFIG.titulo;
+$("#prueba").checked = prueba;
+$("#prueba").onchange = e => { prueba = e.target.checked; guarda("prueba", prueba); rejilla(); };
 $("#cerrar").onclick = cierra;
 $("#velo").onclick = e => { if (e.target.id === "velo") cierra(); };
 document.addEventListener("keydown", e => { if (e.key === "Escape") cierra(); });
