@@ -7,7 +7,7 @@ const guarda = (k, v) => { try { localStorage.setItem("adv_" + k, JSON.stringify
 const lee = (k, def) => { try { return JSON.parse(localStorage.getItem("adv_" + k)) ?? def; } catch (e) { return def; } };
 
 let abiertas = lee("abiertas", []);
-let prueba = lee("prueba", false);
+let prueba = new URLSearchParams(location.search).has("prueba");
 
 // Una casilla está libre en su día de diciembre (de enero a junio, todas abiertas)
 function libre(n) {
