@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendario de Adviento</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="nieve" aria-hidden="true"></div>
+<main>
+  <header>
+    <p id="para"></p>
+    <h1 id="titulo"></h1>
+    <p id="progreso"></p>
+  </header>
+  <section id="rejilla" aria-label="Casillas del calendario"></section>
+  <footer>
+    <span id="firma"></span>
+    <label class="prueba"><input type="checkbox" id="prueba"> Modo prueba (abre todas)</label>
+  </footer>
+</main>
+
+<div id="velo" hidden>
+  <article id="tarjeta" role="dialog" aria-modal="true" aria-labelledby="t-titulo">
+    <button id="cerrar" aria-label="Cerrar">✕</button>
+    <p id="t-dia"></p>
+    <h2 id="t-titulo"></h2>
+    <div id="t-cuerpo"></div>
+  </article>
+</div>
+
+<script src="dias.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

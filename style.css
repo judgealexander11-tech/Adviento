@@ -1,0 +1,80 @@
+:root{
+  --noche:#1b2442; --noche2:#27345f; --nieve:#fdf9f3; --baya:#d1495b;
+  --oro:#f4c96b; --pino:#3b7a63; --tinta:#2a2438;
+}
+*{box-sizing:border-box}
+html{background:var(--noche)}
+body{
+  margin:0; min-height:100vh; color:var(--nieve);
+  font-family:"Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+  background:radial-gradient(ellipse at 50% -10%,var(--noche2),var(--noche) 65%);
+}
+main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:2rem 1rem 3rem}
+header{text-align:center;margin-bottom:1.5rem}
+#para{margin:0;font-style:italic;color:var(--oro)}
+h1{margin:.2rem 0;font-size:clamp(2rem,8vw,3.2rem);font-weight:400;font-style:italic;letter-spacing:.01em}
+#progreso{margin:0;opacity:.75;font-size:.95rem}
+
+#rejilla{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}
+@media(min-width:560px){#rejilla{grid-template-columns:repeat(6,1fr)}}
+
+/* Cada casilla es una ventanita arqueada */
+.casilla{
+  aspect-ratio:3/4; border:2px solid rgba(253,249,243,.25); border-radius:999px 999px 10px 10px;
+  background:rgba(253,249,243,.06); color:var(--nieve); font:inherit; font-size:1.6rem;
+  cursor:pointer; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:.2rem;
+  transition:transform .2s,background .2s,box-shadow .2s;
+}
+.casilla small{font-size:.9rem;opacity:.9}
+.casilla.libre{background:linear-gradient(#ffe7a8,var(--oro));color:var(--tinta);border-color:#fff3cf;box-shadow:0 0 18px rgba(244,201,107,.45)}
+.casilla.libre:hover{transform:translateY(-3px)}
+.casilla.abierta{background:var(--pino);border-color:#8fcab4;color:var(--nieve);box-shadow:none}
+.casilla.bloqueada{cursor:not-allowed;opacity:.55}
+.casilla.tiembla{animation:tiembla .35s}
+@keyframes tiembla{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.casilla:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--oro);outline-offset:2px}
+
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;margin-top:2rem;font-style:italic;opacity:.8}
+.prueba{font-size:.85rem;font-style:normal}
+
+/* Tarjeta */
+#velo{position:fixed;inset:0;z-index:5;background:rgba(10,14,30,.8);display:flex;align-items:center;justify-content:center;padding:1rem;overflow:auto}
+#velo[hidden]{display:none}
+#tarjeta{
+  position:relative; width:min(520px,100%); max-height:92vh; overflow:auto; padding:1.6rem 1.4rem;
+  background:var(--nieve); color:var(--tinta); border-radius:18px; border-top:8px solid var(--baya);
+  animation:abre .25s ease-out;
+}
+@keyframes abre{from{transform:scale(.92);opacity:0}}
+#cerrar{position:absolute;top:.5rem;right:.6rem;border:0;background:none;font-size:1.3rem;cursor:pointer;color:var(--tinta)}
+#t-dia{margin:0;color:var(--baya);font-style:italic}
+#tarjeta h2{margin:.1rem 0 1rem;font-weight:400;font-size:1.6rem}
+#tarjeta p{line-height:1.6}
+.papel{white-space:pre-line;line-height:1.7;font-size:1.05rem}
+.curio{font-size:1.15rem;line-height:1.6;white-space:pre-line}
+img,video{max-width:100%;border-radius:10px;display:block}
+figcaption{font-style:italic;margin-top:.4rem}
+figure{margin:0}
+audio{width:100%}
+.btn,button.op,.accion{
+  display:inline-block;margin:.5rem .4rem 0 0;padding:.55rem 1rem;border:0;border-radius:999px;
+  background:var(--baya);color:#fff;font:inherit;text-decoration:none;cursor:pointer;
+}
+.sec{background:var(--pino)}
+button.op{display:block;width:100%;margin:.4rem 0;background:#efe6d8;color:var(--tinta);text-align:left;border-radius:12px}
+button.op.ok{background:#bfe3cf}
+button.op.mal{background:#f3c1c7}
+input[type=text]{width:100%;padding:.6rem;font:inherit;border:2px solid #d9cdb9;border-radius:10px}
+.msg{min-height:1.5em;font-weight:bold}
+label.chk{display:flex;gap:.6rem;align-items:center;margin-top:1rem;cursor:pointer}
+
+/* Puzzle */
+.tablero{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;width:min(300px,100%);aspect-ratio:1;margin:0 auto;background:var(--tinta);padding:3px;border-radius:8px}
+.ficha{position:relative;border:0;padding:0;background-color:var(--pino);background-size:300% 300%;cursor:pointer;color:#fff}
+.ficha span{position:absolute;left:4px;top:2px;font-size:.8rem;text-shadow:0 0 3px #000}
+.ficha.vacia{background:transparent;cursor:default}
+
+#nieve{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.copo{position:absolute;top:-10px;color:#fff;opacity:.7;animation:cae linear infinite}
+@keyframes cae{to{transform:translateY(105vh) translateX(30px)}}
+@media(prefers-reduced-motion:reduce){.copo{display:none}#tarjeta{animation:none}.casilla{transition:none}}
