@@ -14,7 +14,7 @@ const DIAS = [
   { dia: 3, tipo: "video", titulo: "Vengaaa, el primer regalo.",
     archivo: "video/SISI.mp4", descargable: true },
   { dia: 4, tipo: "audio", titulo: "Un audio curioso... jsjsjsjs",
-    archivo: "audio/audio1.mp3", descargable: true },
+    archivo: "audio/Aitana - SUPERESTRELLA.mp3", descargable: true },
   { dia: 5, tipo: "puzzle", titulo: "Un puzzle curiosito", archivo: "img/puzzle1.jpg" },
   { dia: 6, tipo: "curiosidad", titulo: "Sabías que...",
     texto: "A Alexander le flipa el monte.\n\nEl dato de verdad:\n\nHay 128 cimas para subire en Bizkaia. Y las vamos a subir TODAS." },
