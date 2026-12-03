@@ -54,8 +54,7 @@ const DIAS = [
     texto: "Querida persona:\n\nAquí irá tu carta. Escríbela como si hablaras en voz baja.\n\nCon cariño." },
   { dia: 22, tipo: "carta", titulo: "Una carta para empezar",
     texto: "Querida persona:\n\nAquí irá tu carta. Escríbela como si hablaras en voz baja.\n\nCon cariño." },
-  { dia: 23, tipo: "imagen", titulo: "Imagen exclusiva, censurada y con razón.",
-    archivo: "img/alexsemides.jpg", pie: "Estamos ante la obra magna de la vergüenza."},
+  { dia: 23, tipo: "puzzle", titulo: "Imagen exclusiva.", archivo: "img/Vergu.jpg"},
   { dia: 24, tipo: "carta", titulo: "Una carta para empezar",
     texto: "Querida persona:\n\nAquí irá tu carta. Escríbela como si hablaras en voz baja.\n\nCon cariño." }
 ];
