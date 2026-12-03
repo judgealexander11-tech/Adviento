@@ -17,7 +17,7 @@ const DIAS = [
     archivo: "audio/Aitana - SUPERESTRELLA.mp3", descargable: true },
   { dia: 5, tipo: "puzzle", titulo: "Un puzzle curiosito", archivo: "img/puzzle1.jpg" },
   { dia: 6, tipo: "curiosidad", titulo: "Sabías que...",
-    texto: "A Alexander le flipa el monte.\n\nEl dato de verdad:\n\nHay 128 cimas para subire en Bizkaia. Y las vamos a subir TODAS." },
+    texto: "A Alexander le flipa el monte.\n\nEl dato de verdad:\n\nHay 128 cimas para subir en Bizkaia. Y las vamos a subir TODAS." },
   { dia: 7, tipo: "cuestionario", titulo: "¿Algunas preguntitas?",
     preguntas: [
       { p: "¿Cuál es mi saga de pelícukas favorita?", o: ["Marvel", "Star Wars", "El señor de los anillos"], c: 0 },
