@@ -2,7 +2,7 @@
 const CONFIG = {
   titulo: "Calendario de Adviento",
   para: "Para la supertentrella",
-  firma: "Con cariño, Alex"
+  firma: "Con cariño, Alex"´´
   whatsapp: "34640961497"
 };
 
