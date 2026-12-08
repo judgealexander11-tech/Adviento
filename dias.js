@@ -3,6 +3,7 @@ const CONFIG = {
   titulo: "Calendario de Adviento",
   para: "Para la supertentrella",
   firma: "Con cariño, Alex"
+  whatsapp: "34640961497"
 };
 
 // Tipos: carta, curiosidad, imagen, audio, video, acertijo, cuestionario, puzzle, tarea
@@ -27,8 +28,8 @@ const DIAS = [
     archivo: "video/Olentzero.mp4", descargable: true },
   { dia: 9, tipo: "tarea", titulo: "Un pequeño reto",
     texto: "Hoy toca: ponerte tu música favorita, bailarla y grabarte. jejejeje" },
-  { dia: 10, tipo: "carta", titulo: "Una carta para empezar",
-    texto: "Querida persona:\n\nAquí irá tu carta. Escríbela como si hablaras en voz baja.\n\nCon cariño." },
+  { dia: 10, tipo: "preguntas", titulo: "Imagina:",
+    preguntas: ["Piensa en tú de niña y pon 3 cosas que pedirías y otras 3 que pedirías ahora?"]},
   { dia: 11, tipo: "acertijo", titulo: "Un acertijo",
     pregunta: "Tengo ciudades pero no casas, montañas pero no árboles, agua pero no peces. ¿Qué soy?",
     respuestas: ["mapa", "un mapa"], pista: "Te ayuda a no perderte.", final: "¡Exacto, un mapa!" },
