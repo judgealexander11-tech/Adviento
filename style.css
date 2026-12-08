@@ -77,3 +77,4 @@ label.chk{display:flex;gap:.6rem;align-items:center;margin-top:1rem;cursor:point
 .copo{position:absolute;top:-10px;color:#fff;opacity:.7;animation:cae linear infinite}
 @keyframes cae{to{transform:translateY(105vh) translateX(30px)}}
 @media(prefers-reduced-motion:reduce){.copo{display:none}#tarjeta{animation:none}.casilla{transition:none}}
+textarea{width:100%;padding:.6rem;font:inherit;border:2px solid #d9cdb9;border-radius:10px;resize:vertical;margin-bottom:.4rem}
