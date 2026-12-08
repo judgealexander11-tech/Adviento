@@ -64,6 +64,24 @@ const TIPOS = {
     paso();
   },
 
+  preguntas: (d, el) => {
+    const clave = "resp" + d.dia;
+    const guardadas = lee(clave, []);
+    el.innerHTML = d.preguntas.map((p, i) =>
+      `<p><b>${i + 1}.</b> ${esc(p)}</p><textarea rows="3" placeholder="Escribe aquí…">${esc(guardadas[i] || "")}</textarea>`
+    ).join("") + `<button class="accion">Compartir mis respuestas</button><p class="msg"></p>`;
+    const areas = [...el.querySelectorAll("textarea")], msg = el.querySelector(".msg");
+    areas.forEach(a => a.oninput = () => guarda(clave, areas.map(x => x.value)));
+    el.querySelector("button").onclick = async () => {
+      const texto = `${CONFIG.titulo} · Día ${d.dia}\n\n` +
+        d.preguntas.map((p, i) => `${p}\n→ ${areas[i].value || "(sin respuesta)"}`).join("\n\n");
+      if (CONFIG.whatsapp) { window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(texto)}`, "_blank"); return; }
+      if (navigator.share) { try { await navigator.share({ text: texto }); return; } catch (e) { if (e.name === "AbortError") return; } }
+      try { await navigator.clipboard.writeText(texto); msg.textContent = "Copiado, ya puedes pegarlo en un mensaje 💌"; }
+      catch (e) { msg.textContent = "No se ha podido copiar."; }
+    };
+  },
+  
   puzzle: (d, el) => {
     // Puzzle deslizante 3x3; la ficha 8 es el hueco
     const t = [0, 1, 2, 3, 4, 5, 6, 7, 8];
