@@ -37,9 +37,9 @@ const DIAS = [
     texto: "Y este es un poema que me salio de la mente:\n\nEl primer día\nSentí intriga por esa chica\nEl siguiente\nMe invadió la mente\nNo entendía\nQue es lo que sentía\nQue tu bella cara otra vez vería." },
   { dia: 13, tipo: "cuestionario", titulo: "Sigamos con preguntas curiosas:",
     preguntas: [
-      { p: "¿Que numero llevo en la espalda?", o: ["43", "52", "11", "53"], c: 4 },
+      { p: "¿Que numero llevo en la espalda?", o: ["43", "52", "11", "53"], c: 3 },
       { p: "¿Como es 2 en binario?", o: ["0002", "0010", "0100"], c: 1 },
-      { p: "¿Superheroe favorito?", o: ["Flash", "Batman", "Cualquier ser humano con empatía", "Spider-Man"], c: 4 }
+      { p: "¿Superheroe favorito?", o: ["Flash", "Batman", "Cualquier ser humano con empatía", "Spider-Man"], c: 3 }
     ]},
   { dia: 14, tipo: "carta", titulo: "Una carta para empezar",
     texto: "Querida persona:\n\nAquí irá tu carta. Escríbela como si hablaras en voz baja.\n\nCon cariño." },
