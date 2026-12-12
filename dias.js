@@ -38,7 +38,7 @@ const DIAS = [
   { dia: 13, tipo: "cuestionario", titulo: "Sigamos con preguntas curiosas:",
     preguntas: [
       { p: "¿Que numero llevo en la espalda?", o: ["43", "52", "11", "53"], c: 4 },
-      { p: "¿Como es 2 en binario?", o: ["0002", "0010", "0100"], c: 1 }
+      { p: "¿Como es 2 en binario?", o: ["0002", "0010", "0100"], c: 1 },
       { p: "¿Superheroe favorito?", o: ["Flash", "Batman", "Cualquier ser humano con empatía", "Spider-Man"], c: 4 }
     ]},
   { dia: 14, tipo: "carta", titulo: "Una carta para empezar",
