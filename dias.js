@@ -41,8 +41,8 @@ const DIAS = [
       { p: "¿Como es 2 en binario?", o: ["0002", "0010", "0100"], c: 1 },
       { p: "¿Superheroe favorito?", o: ["Flash", "Batman", "Cualquier ser humano con empatía", "Spider-Man"], c: 3 }
     ]},
-  { dia: 14, tipo: "carta", titulo: "Una carta para empezar",
-    texto: "Querida persona:\n\nAquí irá tu carta. Escríbela como si hablaras en voz baja.\n\nCon cariño." },
+  { dia: 14, tipo: "imagen", titulo: "Imagenes sacadas por la NASA.",
+    archivo: "img/Nagore.png", pie: "Estas son fotos sacadas por satelites, solo para tí.", descargable: true },
   { dia: 15, tipo: "carta", titulo: "Una carta para empezar",
     texto: "Querida persona:\n\nAquí irá tu carta. Escríbela como si hablaras en voz baja.\n\nCon cariño." },
   { dia: 16, tipo: "carta", titulo: "Una carta para empezar",
