@@ -78,3 +78,7 @@ label.chk{display:flex;gap:.6rem;align-items:center;margin-top:1rem;cursor:point
 @keyframes cae{to{transform:translateY(105vh) translateX(30px)}}
 @media(prefers-reduced-motion:reduce){.copo{display:none}#tarjeta{animation:none}.casilla{transition:none}}
 textarea{width:100%;padding:.6rem;font:inherit;border:2px solid #d9cdb9;border-radius:10px;resize:vertical;margin-bottom:.4rem}
+.casilla.especial{border-color:var(--baya);box-shadow:0 0 22px rgba(209,73,91,.6)}
+.casilla.especial.libre{background:linear-gradient(#ffd2d8,var(--baya));color:#fff}
+.casilla.especial.abierta{background:var(--baya)}
+.btn.regalo{font-size:1.15rem;padding:.8rem 1.6rem;margin-top:1rem}
