@@ -58,7 +58,7 @@ const DIAS = [
   { dia: 21, tipo: "carta", titulo: "Un poemita para esta personita.",
     texto: "Cuando pienso en tí,\n\npienso en la inmensidad del universo.\n\nEn las estrellas y supertentrellas\n\nque adornan nuestro cielo,\n\nen qué como es posible,\n\nque lo más bello\n\nesté aquí, tan cerca del infierno." },
   { dia: 22, tipo: "audio", titulo: "Un villancico, que se acerca el dia muejejejej.",
-    archivo: "Ole-Olentzero.mp3", descargable: true },
+    archivo: "audio/Ole-Olentzero.mp3", descargable: true },
   { dia: 23, tipo: "puzzle", titulo: "Imagen exclusiva.", archivo: "img/Vergu.jpg"},
   { dia: 24, tipo: "carta", titulo: "Una carta para empezar",
     texto: "Querida persona:\n\nAquí irá tu carta. Escríbela como si hablaras en voz baja.\n\nCon cariño." }
