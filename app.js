@@ -81,6 +81,11 @@ const TIPOS = {
       catch (e) { msg.textContent = "No se ha podido copiar."; }
     };
   },
+
+  enlace: (d, el) => {
+    el.innerHTML = `<p class="curio">${esc(d.texto)}</p>` +
+      `<a class="btn regalo" href="${esc(d.url)}" target="_blank" rel="noopener">${esc(d.boton || "Abrir mi regalo 🎁")}</a>`;
+  },
   
   puzzle: (d, el) => {
     // Puzzle deslizante 3x3; la ficha 8 es el hueco
@@ -123,7 +128,7 @@ function rejilla() {
   DIAS.forEach(d => {
     const b = document.createElement("button");
     const l = libre(d.dia), a = abiertas.includes(d.dia);
-    b.className = "casilla " + (a ? "abierta" : l ? "libre" : "bloqueada");
+    b.className = "casilla " + (a ? "abierta" : l ? "libre" : "bloqueada") + (d.especial ? " especial" : "");
     b.innerHTML = `${d.dia}<small>${a ? "🎁" : l ? "✨" : "🔒"}</small>`;
     b.setAttribute("aria-label", `Día ${d.dia}${l ? "" : " (aún cerrada)"}`);
     b.onclick = () => {
