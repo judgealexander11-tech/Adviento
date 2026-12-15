@@ -48,8 +48,8 @@ const DIAS = [
   { dia: 16, tipo: "acertijo", titulo: "Otro acertijo",
     pregunta: "Hay algo que, aunque es tuyo, la gente lo utiliza más que tú. ¿Qué es?",
     respuestas: ["Nagore", "yo", "mi nombre"], pista: "Es muy bonito.", final: "Siiii, es el nombre mas bonito!!" },
-  { dia: 17, tipo: "carta", titulo: "Una carta para empezar",
-    texto: "Querida persona:\n\nAquí irá tu carta. Escríbela como si hablaras en voz baja.\n\nCon cariño." },
+  { dia: 17, tipo: "tarea", titulo: "Vale ahora te toca a tí",
+    texto: "Haz una figura de origami, la que tu quieras, pero que mole hehe." },
   { dia: 18, tipo: "carta", titulo: "Se que no te gustan las mates, pero esto te va a gustar.",
     texto: "((x / 5)² + (y / 5 + 0.3)² - 1)³ - ((x - a) / k)² ((y - b) / k + 0.3)³ = 0\n\nEntra en https://www.geogebra.org/classic y pega la formula, ya verás." },
   { dia: 19, tipo: "carta", titulo: "Una carta para empezar",
@@ -61,8 +61,10 @@ const DIAS = [
   { dia: 22, tipo: "audio", titulo: "Un villancico, que se acerca el dia muejejejej.",
     archivo: "audio/Ole-Olentzero.mp3", descargable: true },
   { dia: 23, tipo: "puzzle", titulo: "Imagen exclusiva.", archivo: "img/Vergu.jpg"},
-  { dia: 24, tipo: "carta", titulo: "Una carta para empezar",
-    texto: "Querida persona:\n\nAquí irá tu carta. Escríbela como si hablaras en voz baja.\n\nCon cariño." }
+  { dia: 24, tipo: "enlace", titulo: "Tu regalo final", especial: true,
+    texto: "Has llegado hasta aquí… y esto es lo último. Feliz Navidad 🎄",
+    boton: "Abrir mi regalo 🎁",
+    url: "https://AQUI-VA-TU-PAGINA" },
 ];
 
 // Los días sin personalizar quedan como carta pendiente
