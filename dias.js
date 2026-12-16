@@ -64,7 +64,7 @@ const DIAS = [
   { dia: 24, tipo: "enlace", titulo: "Tu regalo final", especial: true,
     texto: "Has llegado hasta aquí… y esto es lo último. Feliz Navidad 🎄",
     boton: "Abrir mi regalo 🎁",
-    url: "https://AQUI-VA-TU-PAGINA" },
+    url: "https://judgealexander11-tech.github.io/Web-provisional/juegos.html" },
 ];
 
 // Los días sin personalizar quedan como carta pendiente
